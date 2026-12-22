@@ -33,7 +33,7 @@ if api_key:
         
         st.divider()
         st.write("Made in **Hyderabad** ❤️")
-        st.write("B.Tech AIML | Chanda Nagar")
+        st.write("B.Tech AIML | hafeezpet")
 
     # Suggestion Buttons
     col1, col2, col3 = st.columns(3)
