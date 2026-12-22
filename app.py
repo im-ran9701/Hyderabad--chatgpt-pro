@@ -32,7 +32,7 @@ if api_key:
             st.download_button("⬇️ Download Chat", chat_text, file_name="hyderabad-chatgpt-pro.txt")
         
         st.divider()
-        st.write("Made in **Hyderabad** ❤️")
+        st.write("Made in **Hyderabad Made by MOHAMMED IMRAN** ❤️")
         st.write("B.Tech AIML | hafeezpet")
 
     # Suggestion Buttons
